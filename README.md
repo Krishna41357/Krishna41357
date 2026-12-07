@@ -174,24 +174,20 @@ Sub-100ms sync across 10+ concurrent users. Built with React, WebSockets, and a 
 
 <br/>
 
-## 📊 GitHub Stats
+## 📊 GitHub Activity
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats-sigma-five.vercel.app/api?username=Krishna41357&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=818CF8&icon_color=818CF8" />
-<img height="165" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Krishna41357&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=818CF8" />
+<img src="https://ghchart.rshah.org/818CF8/Krishna41357" alt="Contribution chart" width="100%"/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Krishna41357&theme=tokyonight&hide_border=true&background=0f172a&ring=818CF8&fire=818CF8" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Krishna41357&bg_color=0f172a&color=818CF8&line=6366f1&point=ffffff&area=true&hide_border=true" alt="Activity graph" width="100%"/>
 
-</div>
+<img src="https://streak-stats.demolab.com/?user=Krishna41357&theme=tokyonight&hide_border=true&background=0f172a&ring=818CF8&fire=818CF8" alt="Streak stats"/>
 
 <br/>
 
-<div align="center">
-
-### 🐍 Contribution Snake
-
-<img src="https://raw.githubusercontent.com/Krishna41357/Krishna41357/output/github-contribution-grid-snake-dark.svg" width="100%"/>
+![Followers](https://img.shields.io/github/followers/Krishna41357?style=for-the-badge&logo=github&color=6366F1&labelColor=0f172a)
+![Profile views](https://komarev.com/ghpvc/?username=Krishna41357&style=for-the-badge&color=6366f1&labelColor=0f172a)
 
 </div>
 
